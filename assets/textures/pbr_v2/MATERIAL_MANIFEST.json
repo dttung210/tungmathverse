@@ -1,0 +1,89 @@
+{
+  "origin": "original procedural prototypes; no external assets",
+  "maps": [
+    {
+      "id": "warm_concrete",
+      "tileMeters": 1.0,
+      "size": [
+        512,
+        512
+      ],
+      "colorspace": {
+        "basecolor": "sRGB",
+        "normal": "linear +Y tangent",
+        "orm": "linear R=AO G=roughness B=metallic"
+      },
+      "notes": "Warm matte concrete, subtle aggregate. No lighting baked into color.",
+      "files": {
+        "basecolor": {
+          "path": "warm_concrete/basecolor.png",
+          "sha256": "564564b82a8ad7d9dc631615ec8b0d6160373d9bcebb289cbfed1414b717e096"
+        },
+        "normal": {
+          "path": "warm_concrete/normal.png",
+          "sha256": "6cbb57d8d5d0c205c0044965bf55c83ccb7a6fd5dab584446d1378745cc9bf6b"
+        },
+        "orm": {
+          "path": "warm_concrete/orm.png",
+          "sha256": "af68156da2b39d1fed88308d5257c53adc0c462d25c0c3e980c5df3a1fe7c2d8"
+        }
+      }
+    },
+    {
+      "id": "campus_pavers",
+      "tileMeters": 1.2,
+      "size": [
+        512,
+        512
+      ],
+      "colorspace": {
+        "basecolor": "sRGB",
+        "normal": "linear +Y tangent",
+        "orm": "linear R=AO G=roughness B=metallic"
+      },
+      "notes": "Decorative staggered rectangular pavers only, not measured STEM geometry. 4 x 6 repeat.",
+      "files": {
+        "basecolor": {
+          "path": "campus_pavers/basecolor.png",
+          "sha256": "e36c821bf1a1f6d6a8f08e4352852b68e9534690b776b0b1c1f85f55cf25a16f"
+        },
+        "normal": {
+          "path": "campus_pavers/normal.png",
+          "sha256": "a6c5dbf37065a122429c31ce0b8120fdba08d1965058c659d48828b43f32d786"
+        },
+        "orm": {
+          "path": "campus_pavers/orm.png",
+          "sha256": "5efa7e13739f1d7e126476bc767c8d597a1dcffdf6f996504335ac941ffe61d1"
+        }
+      }
+    },
+    {
+      "id": "painted_steel",
+      "tileMeters": 0.75,
+      "size": [
+        512,
+        512
+      ],
+      "colorspace": {
+        "basecolor": "sRGB",
+        "normal": "linear +Y tangent",
+        "orm": "linear R=AO G=roughness B=metallic"
+      },
+      "notes": "Opaque blue-gray painted steel surface; paint is dielectric, metallic=0.",
+      "files": {
+        "basecolor": {
+          "path": "painted_steel/basecolor.png",
+          "sha256": "182a4da1a2776db2d5b50cf938d0df9703f8ae2ba95bfd9b4cfd1bec0d75cd35"
+        },
+        "normal": {
+          "path": "painted_steel/normal.png",
+          "sha256": "bbf78c1aa94c42f625699ffaa3d623c9449a02f5cbe4d9c779a2094581cd6181"
+        },
+        "orm": {
+          "path": "painted_steel/orm.png",
+          "sha256": "258023aaf8978fe3e5023a04b977532800d35f7b0f8ee56a0c247507706f490c"
+        }
+      }
+    }
+  ]
+}

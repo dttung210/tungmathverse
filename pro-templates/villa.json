@@ -1,0 +1,320 @@
+{
+  "schema": 3,
+  "name": "Biệt thự hai tầng",
+  "levels": [
+    {
+      "id": "L1",
+      "name": "Tầng 1",
+      "height": 3.2,
+      "walls": [
+        {
+          "id": "p2",
+          "a": [
+            -5,
+            -3.9
+          ],
+          "b": [
+            5,
+            -3.9
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p3",
+              "kind": "door",
+              "u": 5,
+              "width": 1,
+              "sill": 0,
+              "height": 2.1
+            },
+            {
+              "id": "p4",
+              "kind": "window",
+              "u": 2.2,
+              "width": 1.4,
+              "sill": 0.9,
+              "height": 1.2
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "a": [
+            -5,
+            3.9
+          ],
+          "b": [
+            5,
+            3.9
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p6",
+              "kind": "window",
+              "u": 5,
+              "width": 1.4,
+              "sill": 0.9,
+              "height": 1.2
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "a": [
+            -4.9,
+            -3.8
+          ],
+          "b": [
+            -4.9,
+            3.8
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p8",
+              "kind": "window",
+              "u": 3.8,
+              "width": 1.4,
+              "sill": 0.9,
+              "height": 1.2
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "a": [
+            4.9,
+            -3.8
+          ],
+          "b": [
+            4.9,
+            3.8
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p10",
+              "kind": "window",
+              "u": 3.8,
+              "width": 1.4,
+              "sill": 0.9,
+              "height": 1.2
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "a": [
+            0,
+            -3.8
+          ],
+          "b": [
+            0,
+            3.8
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p12",
+              "kind": "door",
+              "u": 3.8,
+              "width": 1,
+              "sill": 0,
+              "height": 2.1
+            }
+          ]
+        }
+      ],
+      "slabs": [
+        {
+          "id": "p1",
+          "a": [
+            -5,
+            -4
+          ],
+          "b": [
+            5,
+            4
+          ],
+          "material": "wood"
+        }
+      ],
+      "roofs": [],
+      "items": [
+        {
+          "id": "p13",
+          "a": [
+            -4,
+            -3
+          ],
+          "b": [
+            -1.8,
+            -1.8
+          ],
+          "kind": "sofa",
+          "height": 0.9,
+          "material": "sage"
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "name": "Tầng 2",
+      "height": 3.2,
+      "walls": [
+        {
+          "id": "p15",
+          "a": [
+            -5,
+            -3.9
+          ],
+          "b": [
+            2,
+            -3.9
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p16",
+              "kind": "door",
+              "u": 3.5,
+              "width": 1,
+              "sill": 0,
+              "height": 2.1
+            },
+            {
+              "id": "p17",
+              "kind": "window",
+              "u": 1.54,
+              "width": 1.4,
+              "sill": 0.9,
+              "height": 1.2
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "a": [
+            -5,
+            1.9
+          ],
+          "b": [
+            2,
+            1.9
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p19",
+              "kind": "window",
+              "u": 3.5,
+              "width": 1.4,
+              "sill": 0.9,
+              "height": 1.2
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "a": [
+            -4.9,
+            -3.8
+          ],
+          "b": [
+            -4.9,
+            1.8
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p21",
+              "kind": "window",
+              "u": 2.8,
+              "width": 1.4,
+              "sill": 0.9,
+              "height": 1.2
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "a": [
+            1.9,
+            -3.8
+          ],
+          "b": [
+            1.9,
+            1.8
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p23",
+              "kind": "window",
+              "u": 2.8,
+              "width": 1.4,
+              "sill": 0.9,
+              "height": 1.2
+            }
+          ]
+        }
+      ],
+      "slabs": [
+        {
+          "id": "p14",
+          "a": [
+            -5,
+            -4
+          ],
+          "b": [
+            2,
+            2
+          ],
+          "material": "wood"
+        }
+      ],
+      "roofs": [
+        {
+          "id": "p24",
+          "a": [
+            -5.25,
+            -4.25
+          ],
+          "b": [
+            2.25,
+            2.25
+          ],
+          "kind": "flat",
+          "height": 0.35,
+          "material": "slate"
+        }
+      ],
+      "items": [
+        {
+          "id": "p25",
+          "a": [
+            -4,
+            -3
+          ],
+          "b": [
+            -2,
+            0
+          ],
+          "kind": "bed",
+          "height": 0.6,
+          "material": "white"
+        }
+      ]
+    }
+  ]
+}

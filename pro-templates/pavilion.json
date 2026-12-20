@@ -1,0 +1,159 @@
+{
+  "schema": 3,
+  "name": "Gian triển lãm mái chóp",
+  "levels": [
+    {
+      "id": "L1",
+      "name": "Tầng 1",
+      "height": 3.2,
+      "walls": [
+        {
+          "id": "p2",
+          "a": [
+            -4,
+            -3.9
+          ],
+          "b": [
+            4,
+            -3.9
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p3",
+              "kind": "door",
+              "u": 4,
+              "width": 1,
+              "sill": 0,
+              "height": 2.1
+            },
+            {
+              "id": "p4",
+              "kind": "window",
+              "u": 1.76,
+              "width": 1.4,
+              "sill": 0.9,
+              "height": 1.2
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "a": [
+            -4,
+            3.9
+          ],
+          "b": [
+            4,
+            3.9
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p6",
+              "kind": "window",
+              "u": 4,
+              "width": 1.4,
+              "sill": 0.9,
+              "height": 1.2
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "a": [
+            -3.9,
+            -3.8
+          ],
+          "b": [
+            -3.9,
+            3.8
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p8",
+              "kind": "window",
+              "u": 3.8,
+              "width": 1.4,
+              "sill": 0.9,
+              "height": 1.2
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "a": [
+            3.9,
+            -3.8
+          ],
+          "b": [
+            3.9,
+            3.8
+          ],
+          "t": 0.2,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "p10",
+              "kind": "window",
+              "u": 3.8,
+              "width": 1.4,
+              "sill": 0.9,
+              "height": 1.2
+            }
+          ]
+        }
+      ],
+      "slabs": [
+        {
+          "id": "p1",
+          "a": [
+            -4,
+            -4
+          ],
+          "b": [
+            4,
+            4
+          ],
+          "material": "wood"
+        }
+      ],
+      "roofs": [
+        {
+          "id": "p11",
+          "a": [
+            -4.4,
+            -4.4
+          ],
+          "b": [
+            4.4,
+            4.4
+          ],
+          "kind": "pyramid",
+          "height": 2.5,
+          "material": "slate"
+        }
+      ],
+      "items": [
+        {
+          "id": "p12",
+          "a": [
+            -1,
+            -1
+          ],
+          "b": [
+            1,
+            1
+          ],
+          "kind": "table",
+          "height": 0.8,
+          "material": "wood"
+        }
+      ]
+    }
+  ]
+}

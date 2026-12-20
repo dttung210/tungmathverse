@@ -1,0 +1,74 @@
+[
+  {
+    "id": "kloofendal_48d_partly_cloudy_puresky",
+    "type": "HDRI (1K)",
+    "name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+    "authors": "Greg Zaal, Jarod Guest",
+    "license": "CC0 1.0 Universal",
+    "sourceUrl": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "bytes": 1435119
+  },
+  {
+    "id": "hexagonal_concrete_paving",
+    "type": "PBR Texture (1K JPG)",
+    "name": "Hexagonal Concrete Paving",
+    "authors": "Stephan Seeliger",
+    "license": "CC0 1.0 Universal",
+    "sourceUrl": "https://polyhaven.com/a/hexagonal_concrete_paving",
+    "bytes": 2625494
+  },
+  {
+    "id": "aerial_grass_rock",
+    "type": "PBR Texture (1K JPG)",
+    "name": "Aerial Grass Rock",
+    "authors": "Rob Tuytel",
+    "license": "CC0 1.0 Universal",
+    "sourceUrl": "https://polyhaven.com/a/aerial_grass_rock",
+    "bytes": 1788440
+  },
+  {
+    "id": "asphalt_01",
+    "type": "PBR Texture (1K JPG)",
+    "name": "Asphalt 01",
+    "authors": "Dario Barresi, Charlotte Baglioni",
+    "license": "CC0 1.0 Universal",
+    "sourceUrl": "https://polyhaven.com/a/asphalt_01",
+    "bytes": 3063517
+  },
+  {
+    "id": "painted_wooden_bench",
+    "type": "3D Model (1K glTF)",
+    "name": "Painted Wooden Bench",
+    "authors": "Kirill Sannikov",
+    "license": "CC0 1.0 Universal",
+    "sourceUrl": "https://polyhaven.com/a/painted_wooden_bench",
+    "bytes": 1989639
+  },
+  {
+    "id": "calathea_orbifolia_01",
+    "type": "3D Model (1K glTF)",
+    "name": "Calathea Orbifolia 01",
+    "authors": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "sourceUrl": "https://polyhaven.com/a/calathea_orbifolia_01",
+    "bytes": 1876209
+  },
+  {
+    "id": "fern_02",
+    "type": "3D Model (1K glTF)",
+    "name": "Fern 02",
+    "authors": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "sourceUrl": "https://polyhaven.com/a/fern_02",
+    "bytes": 1146361
+  },
+  {
+    "id": "Lantern_01",
+    "type": "3D Model (1K glTF)",
+    "name": "Lantern 01",
+    "authors": "Rajil Jose Macatangay",
+    "license": "CC0 1.0 Universal",
+    "sourceUrl": "https://polyhaven.com/a/Lantern_01",
+    "bytes": 1420416
+  }
+]

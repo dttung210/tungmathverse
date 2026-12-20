@@ -1,0 +1,345 @@
+{
+  "version": "R106",
+  "description": "Verified-license Sketchfab assets. A model is accepted onto a stand only after native WebGL GLTFLoader successfully loads it.",
+  "models": [
+    {
+      "id": "wonder_giza",
+      "file": "wonder_giza.glb",
+      "modelName": "The Great Pyramid of Giza",
+      "author": "ianicolo",
+      "license": "CC BY 4.0",
+      "sourceURL": "https://sketchfab.com/3d-models/the-great-pyramid-of-giza-4a251113722f4d969b6cf2ca5f35c502",
+      "modelUid": "4a251113722f4d969b6cf2ca5f35c502",
+      "provider": "Sketchfab",
+      "sha256": "1bc3b035980c84a6b230f88c712321fe95721ae5a9b752770be7c9604be5fc07",
+      "bytes": 8139668,
+      "verifiedWebGL": true,
+      "verifiedLicenseFromAPI": true,
+      "classification": "photogrammetry",
+      "geometryType": "photogrammetry",
+      "statistics": {
+        "meshes": 4,
+        "triangles": 360321,
+        "materials": 1,
+        "images": 1,
+        "extensions": [
+          "KHR_mesh_quantization"
+        ]
+      },
+      "importedAt": "2026-11-07T07:42:16.883Z",
+      "teacherProvided": false,
+      "optimizedForPlayCanvas": true
+    },
+    {
+      "id": "wonder_colosseum",
+      "file": "wonder_colosseum.glb",
+      "modelName": "Colosseo di Roma",
+      "author": "PanagiotaGalli",
+      "license": "CC BY 4.0",
+      "sourceURL": "https://sketchfab.com/3d-models/colosseo-di-roma-6f1383bb894a4f8fb289fb6777688d68",
+      "modelUid": "6f1383bb894a4f8fb289fb6777688d68",
+      "provider": "Sketchfab",
+      "sha256": "55965867c166ad1033d0f066c7167bdfbf0a4fb22a59b753299aaf897c26659a",
+      "bytes": 4419500,
+      "verifiedWebGL": true,
+      "verifiedLicenseFromAPI": true,
+      "classification": "photogrammetry",
+      "geometryType": "photogrammetry",
+      "statistics": {
+        "meshes": 3,
+        "triangles": 203472,
+        "materials": 2,
+        "images": 2,
+        "extensions": [
+          "KHR_materials_unlit",
+          "KHR_mesh_quantization"
+        ]
+      },
+      "importedAt": "2026-11-07T07:42:16.908Z",
+      "teacherProvided": false,
+      "optimizedForPlayCanvas": true
+    },
+    {
+      "id": "wonder_chichen",
+      "file": "wonder_chichen.glb",
+      "modelName": "Low Poly-Chichén Itzá",
+      "author": "DavidOrdonez",
+      "license": "CC BY 4.0",
+      "sourceURL": "https://sketchfab.com/3d-models/low-poly-chichen-itza-4bb4247ccc5740b8a5e1db834a62d1a1",
+      "modelUid": "4bb4247ccc5740b8a5e1db834a62d1a1",
+      "provider": "Sketchfab",
+      "sha256": "4fa9f35ee673a41abae2b9a0167329a952f9269b916c48fb4032d397149b3731",
+      "bytes": 2217012,
+      "verifiedWebGL": true,
+      "verifiedLicenseFromAPI": true,
+      "classification": "architectural_reconstruction",
+      "geometryType": "architectural_reconstruction",
+      "statistics": {
+        "meshes": 3,
+        "triangles": 7496,
+        "materials": 3,
+        "images": 3,
+        "extensions": [
+          "KHR_mesh_quantization"
+        ]
+      },
+      "importedAt": "2026-11-07T07:42:16.922Z",
+      "teacherProvided": false,
+      "optimizedForPlayCanvas": true
+    },
+    {
+      "id": "wonder_taj",
+      "file": "wonder_taj.glb",
+      "modelName": "Taj Mahal",
+      "author": "Sahistaja",
+      "license": "CC BY 4.0",
+      "sourceURL": "https://sketchfab.com/3d-models/taj-mahal-5288bc889477472a889345e085931e1c",
+      "modelUid": "5288bc889477472a889345e085931e1c",
+      "provider": "Sketchfab",
+      "sha256": "542f801ecbb6839accd913fec946f5dc4072467755eedc81231400a12158b69f",
+      "bytes": 24869096,
+      "verifiedWebGL": true,
+      "verifiedLicenseFromAPI": true,
+      "classification": "architectural_reconstruction",
+      "geometryType": "architectural_reconstruction",
+      "statistics": {
+        "meshes": 32,
+        "triangles": 583742,
+        "materials": 2,
+        "images": 1,
+        "extensions": [
+          "KHR_mesh_quantization"
+        ]
+      },
+      "importedAt": "2026-11-07T07:42:17.191Z",
+      "teacherProvided": false,
+      "optimizedForPlayCanvas": true
+    },
+    {
+      "id": "other_petronas",
+      "file": "other_petronas.glb",
+      "modelName": "Petronas Twin Towers",
+      "author": "NanoRay",
+      "license": "CC BY 4.0",
+      "sourceURL": "https://sketchfab.com/3d-models/petronas-twin-towers-4111f3de53f24ab0a9547205723665b1",
+      "modelUid": "4111f3de53f24ab0a9547205723665b1",
+      "provider": "Sketchfab",
+      "sha256": "db22c25ed1b234d4282de0751a1d2a042d741357fe527a2cc6529c518f934514",
+      "bytes": 1142872,
+      "verifiedWebGL": true,
+      "verifiedLicenseFromAPI": true,
+      "classification": "architectural_reconstruction",
+      "geometryType": "architectural_reconstruction",
+      "statistics": {
+        "meshes": 5,
+        "triangles": 47772,
+        "materials": 5,
+        "images": 0,
+        "extensions": [
+          "KHR_mesh_quantization"
+        ]
+      },
+      "importedAt": "2026-11-07T07:42:17.198Z",
+      "teacherProvided": false,
+      "optimizedForPlayCanvas": true
+    },
+    {
+      "id": "other_louvre",
+      "file": "other_louvre.glb",
+      "modelName": "Pyramide Du Louvre Mini",
+      "author": "Le FabShop",
+      "license": "CC BY 4.0",
+      "sourceURL": "https://sketchfab.com/3d-models/pyramide-du-louvre-mini-95b6b33f6a85407d854397640e9875f0",
+      "modelUid": "95b6b33f6a85407d854397640e9875f0",
+      "provider": "Sketchfab",
+      "sha256": "f3c706581d6707d7d072b69d34aea43bc6d59c9267e247eed948a357486128b0",
+      "bytes": 617836,
+      "verifiedWebGL": true,
+      "verifiedLicenseFromAPI": true,
+      "classification": "architectural_reconstruction",
+      "geometryType": "architectural_reconstruction",
+      "statistics": {
+        "meshes": 1,
+        "triangles": 11648,
+        "materials": 1,
+        "images": 0,
+        "extensions": [
+          "KHR_mesh_quantization"
+        ]
+      },
+      "importedAt": "2026-11-07T07:42:17.201Z",
+      "teacherProvided": false,
+      "optimizedForPlayCanvas": true
+    },
+    {
+      "id": "other_golden_gate",
+      "file": "other_golden_gate.glb",
+      "modelName": "Golden Gate Bridge",
+      "author": "JuanG3D",
+      "license": "CC BY 4.0",
+      "sourceURL": "https://sketchfab.com/3d-models/golden-gate-bridge-a0ee5a9c285849c0819af5f366be3835",
+      "modelUid": "a0ee5a9c285849c0819af5f366be3835",
+      "provider": "Sketchfab",
+      "sha256": "d78904e29d45e3030ccdba5ca552606e881d451c6188c898b81c88a25ceadc32",
+      "bytes": 2424980,
+      "verifiedWebGL": true,
+      "verifiedLicenseFromAPI": true,
+      "classification": "architectural_reconstruction",
+      "geometryType": "architectural_reconstruction",
+      "statistics": {
+        "meshes": 2,
+        "triangles": 159902,
+        "materials": 1,
+        "images": 0,
+        "extensions": [
+          "KHR_mesh_quantization"
+        ]
+      },
+      "importedAt": "2026-11-07T07:42:17.215Z",
+      "teacherProvided": false,
+      "optimizedForPlayCanvas": true
+    },
+    {
+      "id": "other_gateway",
+      "file": "other_gateway.glb",
+      "modelName": "St. Louis Gateway Arch",
+      "author": "joseph.e.mathis",
+      "license": "CC BY 4.0",
+      "sourceURL": "https://sketchfab.com/3d-models/st-louis-gateway-arch-5015279eea634a0aa2822103c8e52fcd",
+      "modelUid": "5015279eea634a0aa2822103c8e52fcd",
+      "provider": "Sketchfab",
+      "sha256": "7799f953a0133d02d1361bc3e1b6dcc6bc2cd8195213e1de16b30a255897d29d",
+      "bytes": 16604424,
+      "verifiedWebGL": true,
+      "verifiedLicenseFromAPI": true,
+      "classification": "architectural_reconstruction",
+      "geometryType": "architectural_reconstruction",
+      "statistics": {
+        "meshes": 163,
+        "triangles": 101704,
+        "materials": 100,
+        "images": 99,
+        "extensions": [
+          "KHR_mesh_quantization"
+        ]
+      },
+      "importedAt": "2026-11-07T07:42:17.320Z",
+      "teacherProvided": false,
+      "optimizedForPlayCanvas": true
+    },
+    {
+      "id": "r106_sydney",
+      "file": "r106_sydney.glb",
+      "modelName": "Sydney Opera House",
+      "author": "Nick Reinhardt",
+      "license": "CC BY 4.0",
+      "sourceURL": "https://sketchfab.com/3d-models/sydney-opera-house-317b2d540f0a4f7e8d87dd3b0372712d",
+      "modelUid": "317b2d540f0a4f7e8d87dd3b0372712d",
+      "provider": "Sketchfab",
+      "sha256": "96c2de12e87f9a65897b9e3ccc1a79cd3279d199f741bc4ecd8350a74269c3b3",
+      "bytes": 9540332,
+      "verifiedWebGL": true,
+      "verifiedLicenseFromAPI": true,
+      "classification": "architectural_reconstruction",
+      "geometryType": "architectural_reconstruction",
+      "statistics": {
+        "meshes": 7,
+        "triangles": 62414,
+        "materials": 7,
+        "images": 18,
+        "extensions": [
+          "KHR_mesh_quantization"
+        ]
+      },
+      "importedAt": "2026-11-07T10:20:32.793Z",
+      "teacherProvided": false,
+      "optimizedForPlayCanvas": true
+    },
+    {
+      "id": "r106_pantheon",
+      "file": "r106_pantheon.glb",
+      "modelName": "Roman Pantheon",
+      "author": "Brian Trepanier",
+      "license": "CC BY 4.0",
+      "sourceURL": "https://sketchfab.com/3d-models/roman-pantheon-8ce20ac5fc3a4af7ab223cdc0caa7d27",
+      "modelUid": "8ce20ac5fc3a4af7ab223cdc0caa7d27",
+      "provider": "Sketchfab",
+      "sha256": "9afaaeae7c2ee7e40fc663432dc2f3f8bd235243b2e70ce3d8f7fa256065facd",
+      "bytes": 2208244,
+      "verifiedWebGL": true,
+      "verifiedLicenseFromAPI": true,
+      "classification": "architectural_reconstruction",
+      "geometryType": "architectural_reconstruction",
+      "statistics": {
+        "meshes": 57,
+        "triangles": 39319,
+        "materials": 1,
+        "images": 1,
+        "extensions": [
+          "KHR_mesh_quantization"
+        ]
+      },
+      "importedAt": "2026-11-07T10:20:55.936Z",
+      "teacherProvided": false,
+      "optimizedForPlayCanvas": true
+    },
+    {
+      "id": "r106_eiffel",
+      "file": "r106_eiffel.glb",
+      "modelName": "Eiffel Tower",
+      "author": "Johnson Martin",
+      "license": "CC BY 4.0",
+      "sourceURL": "https://sketchfab.com/3d-models/eiffel-tower-6830e60d2c1048f2a33e92679664f652",
+      "modelUid": "6830e60d2c1048f2a33e92679664f652",
+      "provider": "Sketchfab",
+      "sha256": "1f5621ca414005af5a5303419db2b73aaf42e5f0ca2aba9725d37a120a0dab62",
+      "bytes": 10672120,
+      "verifiedWebGL": true,
+      "verifiedLicenseFromAPI": true,
+      "classification": "architectural_reconstruction",
+      "geometryType": "architectural_reconstruction",
+      "statistics": {
+        "meshes": 10,
+        "triangles": 453397,
+        "materials": 3,
+        "images": 0,
+        "extensions": [
+          "KHR_materials_ior",
+          "KHR_materials_specular",
+          "KHR_mesh_quantization"
+        ]
+      },
+      "importedAt": "2026-11-07T10:20:58.941Z",
+      "teacherProvided": false,
+      "optimizedForPlayCanvas": true
+    },
+    {
+      "id": "r106_burj",
+      "file": "r106_burj.glb",
+      "modelName": "Burj Khalifa",
+      "author": "SDC PERFORMANCE",
+      "license": "CC BY 4.0",
+      "sourceURL": "https://sketchfab.com/3d-models/burj-khalifa-c1d6f5884c9c4a56b8d8f9c5555f1902",
+      "modelUid": "c1d6f5884c9c4a56b8d8f9c5555f1902",
+      "provider": "Sketchfab",
+      "sha256": "ddb7bf21b0342453b62433f77ca965f5001308e1de318410ced54c2280eb6175",
+      "bytes": 14558304,
+      "verifiedWebGL": true,
+      "verifiedLicenseFromAPI": true,
+      "classification": "architectural_reconstruction",
+      "geometryType": "architectural_reconstruction",
+      "statistics": {
+        "meshes": 11,
+        "triangles": 661662,
+        "materials": 2,
+        "images": 0,
+        "extensions": [
+          "KHR_mesh_quantization"
+        ]
+      },
+      "importedAt": "2026-11-07T10:21:02.521Z",
+      "teacherProvided": false,
+      "optimizedForPlayCanvas": true
+    }
+  ]
+}

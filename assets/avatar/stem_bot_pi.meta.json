@@ -1,0 +1,30 @@
+{
+  "characterId": "stem_bot_pi",
+  "displayName": "Bé Pi 3.0 — Stand-By-Me Tactile Edition (Blender 4.2.9)",
+  "blenderVersion": "4.2.9 LTS",
+  "triangles": 36384,
+  "bones": 22,
+  "shapeKeys": [
+    "Blink",
+    "Smile",
+    "OpenMouth"
+  ],
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Turn",
+    "Wave",
+    "Point",
+    "Talk",
+    "Blink",
+    "Smile",
+    "OpenMouth",
+    "Explain",
+    "Celebrate"
+  ],
+  "minZ_m": 0.0,
+  "maxZ_m": 1.45,
+  "height_m": 1.45,
+  "glbBytes": 4671556
+}

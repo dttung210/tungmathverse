@@ -1,0 +1,110 @@
+{
+  "schema": 5,
+  "name": "Nhà sân trong",
+  "levels": [
+    {
+      "id": "L1",
+      "height": 3,
+      "rooms": [
+        {
+          "id": "R1",
+          "x": -5,
+          "z": -3,
+          "w": 5,
+          "d": 6,
+          "name": "Phòng khách",
+          "material": "ivory",
+          "roof": "gable",
+          "roofH": 1.5
+        },
+        {
+          "id": "R2",
+          "x": 0,
+          "z": -3,
+          "w": 4,
+          "d": 6,
+          "name": "Phòng ngủ",
+          "material": "ivory",
+          "roof": "gable",
+          "roofH": 1.5
+        },
+        {
+          "id": "R3",
+          "x": -5,
+          "z": 3,
+          "w": 5,
+          "d": 3,
+          "name": "Bếp",
+          "material": "ivory",
+          "roof": "gable",
+          "roofH": 1.5
+        },
+        {
+          "id": "R4",
+          "x": 4,
+          "z": -3,
+          "w": 3,
+          "d": 9,
+          "name": "Hành lang",
+          "material": "ivory",
+          "roof": "gable",
+          "roofH": 1.5
+        },
+        {
+          "id": "R5",
+          "x": 0,
+          "z": 6,
+          "w": 7,
+          "d": 2,
+          "name": "Phòng sinh hoạt",
+          "material": "ivory",
+          "roof": "gable",
+          "roofH": 1.5
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "id": "O1",
+      "room": "R1",
+      "side": "S",
+      "offset": 2.5,
+      "kind": "door",
+      "width": 1,
+      "height": 2.1,
+      "sill": 0
+    },
+    {
+      "id": "O2",
+      "room": "R1",
+      "side": "N",
+      "offset": 2.5,
+      "kind": "window",
+      "width": 1.2,
+      "height": 1.2,
+      "sill": 0.9
+    },
+    {
+      "id": "O3",
+      "room": "R1",
+      "side": "E",
+      "offset": 3,
+      "kind": "door",
+      "width": 1,
+      "height": 2.1,
+      "sill": 0
+    },
+    {
+      "id": "O4",
+      "room": "R2",
+      "side": "N",
+      "offset": 2,
+      "kind": "window",
+      "width": 1.2,
+      "height": 1.2,
+      "sill": 0.9
+    }
+  ],
+  "platforms": []
+}

@@ -1,0 +1,30 @@
+{
+  "characterId": "stem_bot_pi",
+  "displayName": "Doraemon 4.1 — Stand-By-Me Tactile Edition (Blender 4.2.9)",
+  "blenderVersion": "4.2.9 LTS",
+  "triangles": 31428,
+  "bones": 20,
+  "shapeKeys": [
+    "Blink",
+    "Smile",
+    "OpenMouth"
+  ],
+  "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Turn",
+    "Wave",
+    "Point",
+    "Talk",
+    "Blink",
+    "Smile",
+    "OpenMouth",
+    "Explain",
+    "Celebrate"
+  ],
+  "minZ_m": -0.00264,
+  "maxZ_m": 1.34776,
+  "height_m": 1.3504,
+  "glbBytes": 4376148
+}

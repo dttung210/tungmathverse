@@ -1,0 +1,101 @@
+{
+  "licenseSummary": "All external assets are CC0 1.0 from Poly Haven",
+  "assets": [
+    {
+      "id": "sofa_03",
+      "category": "furniture",
+      "source": "https://polyhaven.com/a/sofa_03",
+      "license": "CC0 1.0 Universal",
+      "path": "assets/v13/furniture/sofa_03/sofa_03_1k.gltf"
+    },
+    {
+      "id": "modern_arm_chair_01",
+      "category": "furniture",
+      "source": "https://polyhaven.com/a/modern_arm_chair_01",
+      "license": "CC0 1.0 Universal",
+      "path": "assets/v13/furniture/modern_arm_chair_01/modern_arm_chair_01_1k.gltf"
+    },
+    {
+      "id": "coffee_table_round_01",
+      "category": "furniture",
+      "source": "https://polyhaven.com/a/coffee_table_round_01",
+      "license": "CC0 1.0 Universal",
+      "path": "assets/v13/furniture/coffee_table_round_01/coffee_table_round_01_1k.gltf"
+    },
+    {
+      "id": "potted_plant_01",
+      "category": "vegetation",
+      "source": "https://polyhaven.com/a/potted_plant_01",
+      "license": "CC0 1.0 Universal",
+      "path": "assets/v13/vegetation/potted_plant_01/potted_plant_01_1k.gltf"
+    },
+    {
+      "id": "potted_plant_04",
+      "category": "vegetation",
+      "source": "https://polyhaven.com/a/potted_plant_04",
+      "license": "CC0 1.0 Universal",
+      "path": "assets/v13/vegetation/potted_plant_04/potted_plant_04_1k.gltf"
+    },
+    {
+      "id": "qwantani_afternoon_puresky",
+      "category": "environment",
+      "source": "https://polyhaven.com/a/qwantani_afternoon_puresky",
+      "license": "CC0 1.0 Universal",
+      "path": "assets/v13/environment/qwantani_afternoon_puresky_1k.hdr"
+    },
+    {
+      "id": "fine_grained_wood",
+      "source": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "offlineEmbedded": true
+    },
+    {
+      "id": "dark_paneled_wood",
+      "source": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "offlineEmbedded": true
+    },
+    {
+      "id": "ceramic_roof_01",
+      "source": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "offlineEmbedded": true
+    },
+    {
+      "id": "granite_tile_02",
+      "source": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "offlineEmbedded": true
+    },
+    {
+      "id": "blue_floor_tiles_01",
+      "source": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "offlineEmbedded": true
+    },
+    {
+      "id": "grass_ground",
+      "source": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "offlineEmbedded": true
+    },
+    {
+      "id": "island_tree_01 -> v13_palm_tree.glb",
+      "source": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "offlineEmbedded": true
+    },
+    {
+      "id": "fern_02 -> v13_fern_cluster.glb",
+      "source": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "offlineEmbedded": true
+    },
+    {
+      "id": "coast_rocks_01 -> v13_garden_rock.glb",
+      "source": "Poly Haven",
+      "license": "CC0 1.0 Universal",
+      "offlineEmbedded": true
+    }
+  ]
+}
