@@ -1,0 +1,1 @@
+import{t as e}from"./houseBuilder-VYcX53_G.js";var t=e(((e,t)=>{t.exports={}}));export default t();
