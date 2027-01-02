@@ -1,0 +1,277 @@
+/**
+ * STEM x MathVerse — Nhu That UI Polish (Plan 4, Prompt 80)
+ * - Scoped 100% under html:not(.nhuthat-off) so ?nhuthatOff=1 restores original CSS.
+ * - Fixes 1280px Campus top HUD bar overflow while keeping 100% of buttons on 1 single row.
+ * - Applies subtle translucent glassmorphism to Campus & House Builder toolbars.
+ * - Guarantees UI & 3D label layers sit strictly above z-index: 2 (#nhuthat-cine-grade & #nhuthat-dust-layer).
+ */
+
+/* ==========================================================================
+   1. Stacking Order Protection (strictly above z-index: 2 post-fx/dust layers)
+   ========================================================================== */
+html:not(.nhuthat-off) #labels-layer {
+    z-index: 6;
+}
+
+html:not(.nhuthat-off) #ui-root {
+    z-index: 12;
+}
+
+html:not(.nhuthat-off) #hb-labels-layer {
+    z-index: 12;
+}
+
+html:not(.nhuthat-off) #hb-ui {
+    z-index: 20;
+}
+
+html:not(.nhuthat-off) #pro-studio-root {
+    z-index: 22;
+}
+
+html:not(.nhuthat-off) #v4-studio-root,
+html:not(.nhuthat-off) #v5-studio-root {
+    z-index: 23;
+}
+
+html:not(.nhuthat-off) #unified-studio-root {
+    z-index: 25;
+}
+
+/* Prompt 80: Hide FPS counter in normal mode; show only when ?nhuthatDebug=1 */
+html:not(.nhuthat-off):not(.nhuthat-debug) #walk-fps-badge,
+html:not(.nhuthat-off):not(.nhuthat-debug) .top-bar .fps-badge {
+    display: none !important;
+}
+
+/* ==========================================================================
+   2. Campus (index.html) — Subtle Glassmorphism & Sleek Toolbar Stepping Back
+   ========================================================================== */
+html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar,
+html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar {
+    background: rgba(11, 20, 34, 0.68) !important;
+    border: 1px solid rgba(255, 255, 255, 0.16) !important;
+    box-shadow:
+        0 6px 22px rgba(2, 8, 20, 0.34),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14) !important;
+    border-radius: 14px !important;
+    min-height: 42px !important;
+}
+
+html:not(.nhuthat-off):not(.v55-fast-glass).stem-universe-graphics-v2 .top-bar,
+html:not(.nhuthat-off):not(.v55-fast-glass).stem-v13-theme.stem-universe-graphics-v2 .top-bar,
+html:not(.nhuthat-off):not(.v55-fast-glass).stem-v13-theme.stem-universe-graphics-v2 .v14-room-dock,
+html:not(.nhuthat-off):not(.v55-fast-glass).stem-v13-theme.stem-universe-graphics-v2 .walk-guide-card,
+html:not(.nhuthat-off):not(.v55-fast-glass).stem-v13-theme.stem-universe-graphics-v2 .dpad-grid,
+html:not(.nhuthat-off):not(.v55-fast-glass).stem-v13-theme.stem-universe-graphics-v2 .stage-bottombar,
+html:not(.nhuthat-off):not(.v55-fast-glass).stem-v13-theme.stem-universe-graphics-v2 .settings-popover,
+html:not(.nhuthat-off):not(.v55-fast-glass).stem-v13-theme.stem-universe-graphics-v2 .interact-prompt,
+html:not(.nhuthat-off):not(.v55-fast-glass) .v14-dpad-dock .speed-mult-group {
+    -webkit-backdrop-filter: blur(8px) saturate(135%) !important;
+    backdrop-filter: blur(8px) saturate(135%) !important;
+}
+
+html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .v14-room-dock,
+html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .walk-guide-card,
+html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .dpad-grid,
+html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .stage-bottombar,
+html:not(.nhuthat-off) .v14-dpad-dock .speed-mult-group {
+    background: rgba(11, 20, 34, 0.7) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    box-shadow:
+        0 6px 20px rgba(2, 8, 20, 0.32),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12) !important;
+}
+
+html:not(.nhuthat-off).stem-universe-graphics-v2 .grade-strip,
+html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .grade-strip {
+    background: rgba(8, 15, 28, 0.48) !important;
+    border: 1px solid rgba(255, 255, 255, 0.13) !important;
+}
+
+html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .btn,
+html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .btn {
+    border-color: rgba(255, 255, 255, 0.16) !important;
+    line-height: 1.2 !important;
+}
+
+html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .zone-dot,
+html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .zone-dot {
+    width: 7px !important;
+    height: 7px !important;
+    flex-shrink: 0 !important;
+}
+
+/* ==========================================================================
+   3. Campus (index.html) — 1280px–1440px Single-Row Top HUD Overflow Fix
+   ========================================================================== */
+@media (max-width: 1440px) {
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar {
+        width: calc(100% - 16px) !important;
+        max-width: calc(100vw - 16px) !important;
+        margin: 8px 8px 0 !important;
+        padding: 4px 8px !important;
+        gap: 6px !important;
+        min-height: 40px !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+    }
+
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .bar-row,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .bar-row {
+        gap: 3px !important;
+        flex-wrap: nowrap !important;
+        min-width: 0 !important;
+    }
+
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .bar-row:first-child,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .bar-row:first-child {
+        flex: 0 1 auto !important;
+    }
+
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .bar-row:last-child,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .bar-row:last-child {
+        flex: 0 0 auto !important;
+    }
+
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .zone-pill,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .zone-pill {
+        max-width: 148px !important;
+        padding: 3.5px 8px !important;
+        font-size: 10.8px !important;
+        gap: 5px !important;
+        flex-shrink: 1 !important;
+    }
+
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .grade-strip,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .grade-strip {
+        padding: 2px 3px !important;
+        gap: 1px !important;
+        flex-shrink: 1 !important;
+    }
+
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .grade-chip,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .grade-chip {
+        padding: 3px 5px !important;
+        font-size: 10.8px !important;
+        flex-shrink: 0 !important;
+    }
+
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .grade-divider,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .grade-divider {
+        margin: 0 1px !important;
+        height: 11px !important;
+        flex-shrink: 0 !important;
+    }
+
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .btn,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .btn {
+        padding: 3.5px 6px !important;
+        font-size: 10.8px !important;
+        gap: 3px !important;
+        border-radius: 9px !important;
+        flex-shrink: 0 !important;
+    }
+
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .btn.v55-hide-hud-btn {
+        padding: 3.5px 6px !important;
+        font-size: 10.8px !important;
+    }
+
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar #btn-walk-photo-hd {
+        padding: 3.5px 5.5px !important;
+    }
+
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .fps-badge,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .fps-badge {
+        padding: 2.5px 6px !important;
+        font-size: 10.5px !important;
+        white-space: nowrap !important;
+        flex-shrink: 0 !important;
+    }
+}
+
+/* Extra-tight safety band for 1200px–1300px laptops */
+@media (max-width: 1300px) {
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar {
+        padding: 3.5px 7px !important;
+        gap: 5px !important;
+    }
+
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .zone-pill,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .zone-pill {
+        max-width: 142px !important;
+        padding: 3px 7px !important;
+        font-size: 10.5px !important;
+    }
+
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .grade-chip,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .grade-chip {
+        padding: 3px 4.5px !important;
+        font-size: 10.5px !important;
+    }
+
+    html:not(.nhuthat-off).stem-universe-graphics-v2 .top-bar .btn,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .btn,
+    html:not(.nhuthat-off).stem-v13-theme.stem-universe-graphics-v2 .top-bar .btn.v55-hide-hud-btn {
+        padding: 3px 5.5px !important;
+        font-size: 10.5px !important;
+    }
+}
+
+/* ==========================================================================
+   4. House Builder (house-builder.html) — Translucent Glass Toolbars
+   ========================================================================== */
+html:not(.nhuthat-off) .uni-word-ribbon,
+html:not(.nhuthat-off) .uni-bottom-tray {
+    background: rgba(255, 255, 255, 0.84) !important;
+    -webkit-backdrop-filter: blur(8px) saturate(135%) !important;
+    backdrop-filter: blur(8px) saturate(135%) !important;
+    border-color: rgba(15, 61, 71, 0.14) !important;
+    box-shadow:
+        0 6px 22px rgba(15, 23, 42, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.72) !important;
+}
+
+html:not(.nhuthat-off) .uni-word-ribbon.uni-slim-top .uni-ribbon-tabs {
+    background: linear-gradient(
+        rgba(255, 255, 255, 0.78) 0%,
+        rgba(241, 247, 247, 0.72) 100%
+    ) !important;
+}
+
+html:not(.nhuthat-off) .uni-tray-head {
+    background: rgba(239, 246, 245, 0.78) !important;
+    border-bottom-color: rgba(15, 61, 71, 0.1) !important;
+}
+
+html:not(.nhuthat-off) .uni-ribbon-strip {
+    background: rgba(255, 255, 255, 0.65) !important;
+}
+
+html:not(.nhuthat-off) .uni-math-pill,
+html:not(.nhuthat-off) .uni-welcome-bar,
+html:not(.nhuthat-off) .uni-float-plan,
+html:not(.nhuthat-off) .uni-math-popover {
+    background: rgba(255, 255, 255, 0.86) !important;
+    -webkit-backdrop-filter: blur(8px) saturate(135%) !important;
+    backdrop-filter: blur(8px) saturate(135%) !important;
+    border-color: rgba(15, 61, 71, 0.15) !important;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.14) !important;
+}
+
+html:not(.nhuthat-off) .hb-topbar,
+html:not(.nhuthat-off) .hb-bottom-bar,
+html:not(.nhuthat-off) .hb-left-panel,
+html:not(.nhuthat-off) .hb-right-panel {
+    background: rgba(255, 255, 255, 0.84) !important;
+    -webkit-backdrop-filter: blur(8px) saturate(135%) !important;
+    backdrop-filter: blur(8px) saturate(135%) !important;
+    border-color: rgba(15, 61, 71, 0.14) !important;
+    box-shadow:
+        0 6px 22px rgba(15, 23, 42, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.72) !important;
+}
